@@ -73,6 +73,17 @@ So people know what the backend exposes:
 
 ## 📸 Screenshots
 
+### ➤ interface
+![User Form](https://github.com/malak-khouja/user-management-system/blob/main/capture/UserManager%20cap2.png?raw=true)
+
+### ➤ database
+![User Table](https://github.com/malak-khouja/user-management-system/blob/main/capture/UserManager%20cap3.png?raw=true)
+
+### ➤ frontend code
+![Edit User](https://github.com/malak-khouja/user-management-system/blob/main/capture/UserManager%20cap4.png?raw=true)
+
+### ➤ Backend code
+![Delete User](https://github.com/malak-khouja/user-management-system/blob/main/capture/UserManager%20cap5.png?raw=true)
 
 ---
 
