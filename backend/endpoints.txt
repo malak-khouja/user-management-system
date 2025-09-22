@@ -1,0 +1,5 @@
+user:
+post http://localhost:3000/user/add (add user)
+get http://localhost:3000/user/getall (get all users)
+put http://localhost:3000/user/update/id (update user)
+delete http://localhost:3000/user/delete/id (delete user)
